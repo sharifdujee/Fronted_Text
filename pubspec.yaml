@@ -1,0 +1,30 @@
+name: fonted_text
+description: >-
+  A drop-in replacement for Flutter's Text with Google Fonts or asset fonts,
+  app-wide defaults, theme-based variants, gradient text and selectable text.
+version: 1.0.0
+homepage: https://github.com/YOUR_GITHUB/fonted_text
+repository: https://github.com/YOUR_GITHUB/fonted_text
+issue_tracker: https://github.com/YOUR_GITHUB/fonted_text/issues
+topics:
+  - text
+  - fonts
+  - typography
+  - google-fonts
+  - widget
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ">=6.1.0 <8.0.0"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ">=4.0.0 <7.0.0"
+
+flutter:

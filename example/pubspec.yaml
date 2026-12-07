@@ -1,0 +1,15 @@
+name: fonted_text_example
+description: Example app for the fonted_text package.
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fonted_text:
+    path: ../
+
+flutter:
+  uses-material-design: true
